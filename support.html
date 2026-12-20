@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <title>İftarım — Destek</title>
+  <style>
+    :root {
+      --bg: #F6F1E7;
+      --surface: #EDE6D8;
+      --accent: #7C4015;
+      --text-primary: #1C1915;
+      --text-secondary: #5E564C;
+      --border: #DED5C5;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0E1116;
+        --surface: #161B22;
+        --accent: #DFB66E;
+        --text-primary: #F2ECE1;
+        --text-secondary: #9B958B;
+        --border: #252A33;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text-primary);
+      font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+      padding: 48px 20px 64px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    main {
+      max-width: 640px;
+      margin: 0 auto;
+    }
+
+    header {
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 28px;
+    }
+
+    .brand {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    h1 {
+      font-family: "IBM Plex Serif", Georgia, serif;
+      font-size: 30px;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+      margin-bottom: 8px;
+    }
+
+    .lead {
+      font-size: 15px;
+      color: var(--text-secondary);
+    }
+
+    section {
+      padding: 20px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    section:last-of-type {
+      border-bottom: none;
+    }
+
+    h2 {
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: var(--text-primary);
+    }
+
+    p {
+      font-size: 15px;
+      color: var(--text-secondary);
+      margin-bottom: 10px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .contact-box {
+      background-color: var(--surface);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-top: 12px;
+    }
+
+    footer {
+      margin-top: 32px;
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="brand">İftarım · com.iftarim.vakit</p>
+      <h1>Destek ve Sık Sorulanlar</h1>
+      <p class="lead">Türkiye’nin 81 ili ve 973 ilçesi için çevrimdışı, reklamsız 2027 Ramazan ve vakit takvimi.</p>
+    </header>
+
+    <section>
+      <h2>Bildirimler gelmiyorsa ne yapmalıyım?</h2>
+      <p>
+        İftarım vakit alarmlarını tamamen cihaz içinde önümüzdeki 14 gün için zamanlar.
+        Uygulama içindeki <strong>Ayarlar → Bildirimler</strong> bölümünün açık olduğundan ve
+        cihazınızın sistem ayarlarından İftarım için bildirim izninin verildiğinden emin olun.
+      </p>
+    </section>
+
+    <section>
+      <h2>Konum (il/ilçe) nasıl değiştirilir?</h2>
+      <p>
+        İftarım gizliliğiniz için GPS izni istemez. Ana ekrandaki il/ilçe adına veya
+        <strong>Ayarlar → Konum</strong> satırına dokunarak plaka kodu ya da il/ilçe adıyla
+        istediğiniz an yeni konum seçebilirsiniz.
+      </p>
+    </section>
+
+    <section>
+      <h2>Verilerim nerede saklanır?</h2>
+      <p>
+        Tüm vakit tercihleriniz, günlük ibadet işaretlemeleriniz ve kaza sayaçlarınız yalnızca
+        kendi cihazınızda saklanır; hiçbir sunucuya gönderilmez. Ayrıntılar için
+        <a href="./privacy-policy.html">Gizlilik Politikası</a> sayfasını inceleyebilirsiniz.
+      </p>
+    </section>
+
+    <section>
+      <h2>İletişim</h2>
+      <p>Hata bildirimi, öneri veya destek talepleriniz için doğrudan geliştiriciye ulaşabilirsiniz:</p>
+      <div class="contact-box">
+        <p><strong>E-posta:</strong> <a href="mailto:berkcansuner@gmail.com">berkcansuner@gmail.com</a></p>
+      </div>
+    </section>
+
+    <footer>
+      İftarım · Çevrimdışı 2026–2027 Namaz Vakitleri &amp; Ramazan İmsakiyesi
+    </footer>
+  </main>
+</body>
+</html>

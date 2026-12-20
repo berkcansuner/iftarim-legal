@@ -7,24 +7,24 @@
   <title>İftarım — Gizlilik Politikası</title>
   <style>
     :root {
-      --bg: #0B1320;
-      --surface: #131F33;
-      --surface-elevated: #1B2A44;
-      --accent: #E2C275;
-      --text-primary: #F4F6FA;
-      --text-secondary: #94A3B8;
-      --border: #1E2E4A;
+      --bg: #F6F1E7;
+      --surface: #EDE6D8;
+      --surface-elevated: #E3DACA;
+      --accent: #7C4015;
+      --text-primary: #1C1915;
+      --text-secondary: #5E564C;
+      --border: #DED5C5;
     }
 
-    @media (prefers-color-scheme: light) {
+    @media (prefers-color-scheme: dark) {
       :root {
-        --bg: #FAF7F2;
-        --surface: #F2EDE4;
-        --surface-elevated: #E6DFD3;
-        --accent: #B68D2C;
-        --text-primary: #18181B;
-        --text-secondary: #64615B;
-        --border: #E2DBD0;
+        --bg: #0E1116;
+        --surface: #161B22;
+        --surface-elevated: #1F252F;
+        --accent: #DFB66E;
+        --text-primary: #F2ECE1;
+        --text-secondary: #9B958B;
+        --border: #252A33;
       }
     }
 
@@ -37,7 +37,7 @@
     body {
       background-color: var(--bg);
       color: var(--text-primary);
-      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       line-height: 1.65;
       padding: 40px 20px 64px;
       -webkit-font-smoothing: antialiased;
@@ -171,7 +171,7 @@
       </p>
       <ul>
         <li><strong>Konum tercihi:</strong> Manuel olarak seçtiğiniz il/ilçe kimliği (GPS kullanılmaz).</li>
-        <li><strong>Görünüm ve bildirim tercihleri:</strong> Seçtiğiniz tema (Gece, Kâğıt, AMOLED) ve vakit alarm ayarları.</li>
+        <li><strong>Görünüm ve bildirim tercihleri:</strong> Seçtiğiniz tema (Açık, Gece, AMOLED) ve vakit alarm ayarları.</li>
         <li><strong>İbadet ve kaza kayıtları:</strong> Yalnızca kendi cihazınızda gördüğünüz günlük işaretlemeler ve kaza sayaçları.</li>
       </ul>
     </section>
@@ -180,12 +180,12 @@
       <h2>3. Uygulama İzinleri</h2>
       <p>İftarım yalnızca yerel hatırlatıcılar için gereken asgari izinleri kullanır:</p>
       <ul>
-        <li><code>POST_NOTIFICATIONS</code> ve <code>VIBRATE</code>: İsteğe bağlı olarak açtığınız sahur, iftar ve vakit bildirimlerini cihaz içinde zamanlamak için.</li>
-        <li><code>RECEIVE_BOOT_COMPLETED</code>: Cihaz yeniden başlatıldıktan sonra yerel vakit alarmlarının çalışmaya devam etmesi için.</li>
+        <li><strong>Yerel Bildirim İzni</strong> (iOS <code>UNUserNotificationCenter</code> / Android <code>POST_NOTIFICATIONS</code> ve <code>VIBRATE</code>): İsteğe bağlı olarak açtığınız sahur, iftar ve vakit bildirimlerini yalnızca cihaz içinde zamanlamak için.</li>
+        <li><strong>Yeniden Başlatma Alıcısı</strong> (Android <code>RECEIVE_BOOT_COMPLETED</code>): Cihaz yeniden başlatıldıktan sonra yerel vakit alarmlarının çalışmaya devam etmesi için.</li>
       </ul>
       <p style="margin-top: 10px;">
-        <strong>Engellenen izinler:</strong> Konum (GPS/ağ), kamera, mikrofon, dosya/medya erişimi ve
-        Google Reklam Kimliği (<code>AD_ID</code>) kesinlikle kullanılmaz ve derleme manifestinde açıkça engellenmiştir.
+        <strong>Kullanılmayan izinler:</strong> Konum (GPS/ağ), kamera, mikrofon, dosya/medya erişimi,
+        izleme (<code>NSPrivacyTracking: false</code> / ATT) ve reklam kimliği (<code>IDFA</code> / <code>AD_ID</code>) kesinlikle kullanılmaz.
       </p>
     </section>
 
