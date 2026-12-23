@@ -7,24 +7,24 @@
   <title>İftarım — Gizlilik Politikası</title>
   <style>
     :root {
-      --bg: #F6F1E7;
-      --surface: #EDE6D8;
-      --surface-elevated: #E3DACA;
+      --bg: #F8F7F5;
+      --surface: #F0EEEB;
+      --surface-elevated: #E6E3DE;
       --accent: #7C4015;
       --text-primary: #1C1915;
-      --text-secondary: #5E564C;
-      --border: #DED5C5;
+      --text-secondary: #57524A;
+      --border: #DCD9D3;
     }
 
     @media (prefers-color-scheme: dark) {
       :root {
-        --bg: #0E1116;
-        --surface: #161B22;
-        --surface-elevated: #1F252F;
+        --bg: #141312;
+        --surface: #1D1C1A;
+        --surface-elevated: #292724;
         --accent: #DFB66E;
         --text-primary: #F2ECE1;
-        --text-secondary: #9B958B;
-        --border: #252A33;
+        --text-secondary: #ADA79C;
+        --border: #33312D;
       }
     }
 
@@ -150,7 +150,7 @@
     <header>
       <p class="eyebrow">İftarım · com.iftarim.vakit</p>
       <h1>Gizlilik Politikası</h1>
-      <p class="meta">Son güncelleme: 15 Aralık 2026 · %100 Çevrimdışı &amp; Reklamsız</p>
+      <p class="meta">Son güncelleme: 23 Aralık 2026 · Reklamsız, üyeliksiz</p>
     </header>
 
     <section class="card highlight-card">
@@ -158,14 +158,15 @@
       <p>
         <strong>İftarım</strong> uygulaması hiçbir kişisel veriyi toplamaz, işlemez, sunucuya göndermez
         veya üçüncü taraflarla paylaşmaz. Uygulama üyelik gerektirmez, reklam göstermez ve hiçbir
-        analitik ya da takip SDK’sı içermez.
+        analitik ya da takip SDK’sı içermez. Tek istisna Kur’an dinlemedir: sesin geldiği hizmet
+        IP adresinizi görebilir (bkz. 4. bölüm).
       </p>
     </section>
 
     <section class="card">
       <h2>2. Cihazınızda Saklanan Yerel Veriler</h2>
       <p>
-        Uygulamanın tüm işlevleri (Türkiye’nin 81 ili için 2026–2027 vakit hesaplamaları, imsakiye,
+        Kur’an dinleme dışındaki tüm işlevler (Türkiye’nin 81 ili için 2026–2027 vakit hesaplamaları, imsakiye,
         günlük ibadet ve kaza takibi) tamamen internet bağlantısı olmadan, yalnızca cihazınızdaki yerel
         SQLite veritabanında (<code>iftarim.db</code>) çalışır. Cihazınızda tutulan bilgiler şunlardır:
       </p>
@@ -173,16 +174,19 @@
         <li><strong>Konum tercihi:</strong> Manuel olarak seçtiğiniz il/ilçe kimliği (GPS kullanılmaz).</li>
         <li><strong>Görünüm ve bildirim tercihleri:</strong> Seçtiğiniz tema (Açık, Gece, AMOLED) ve vakit alarm ayarları.</li>
         <li><strong>İbadet ve kaza kayıtları:</strong> Yalnızca kendi cihazınızda gördüğünüz günlük işaretlemeler ve kaza sayaçları.</li>
+        <li><strong>Kur’an dinleme:</strong> Son dinlediğiniz sure ve kaldığınız yer.</li>
       </ul>
     </section>
 
     <section class="card">
       <h2>3. Uygulama İzinleri</h2>
-      <p>İftarım yalnızca yerel hatırlatıcılar için gereken asgari izinleri kullanır:</p>
+      <p>İftarım yalnızca yerel hatırlatıcılar ve Kur’an dinleme için gereken asgari izinleri kullanır:</p>
       <ul>
         <li><strong>Yerel Bildirim İzni</strong> (iOS <code>UNUserNotificationCenter</code> / Android <code>POST_NOTIFICATIONS</code> ve <code>VIBRATE</code>): İsteğe bağlı olarak açtığınız sahur, iftar ve vakit bildirimlerini yalnızca cihaz içinde zamanlamak için.</li>
         <li><strong>Yeniden Başlatma Alıcısı</strong> (Android <code>RECEIVE_BOOT_COMPLETED</code>): Cihaz yeniden başlatıldıktan sonra yerel vakit alarmlarının çalışmaya devam etmesi için.</li>
+        <li><strong>Arka Planda Ses</strong> (Android <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>): Başlattığınız surenin ekran kapalıyken de çalması için.</li>
       </ul>
+      <p>Kıble pusulası, telefonunuzun hareket ve yön sensörlerini yalnızca Kıble bölümü açıkken ve cihaz içinde kullanır; bu veri kaydedilmez ve hiçbir yere gönderilmez. Kıble açısı, seçtiğiniz ilçeye göre hesaplanır, GPS kullanılmaz.</p>
       <p style="margin-top: 10px;">
         <strong>Kullanılmayan izinler:</strong> Konum (GPS/ağ), kamera, mikrofon, dosya/medya erişimi,
         izleme (<code>NSPrivacyTracking: false</code> / ATT) ve reklam kimliği (<code>IDFA</code> / <code>AD_ID</code>) kesinlikle kullanılmaz.
@@ -193,8 +197,14 @@
       <h2>4. Üçüncü Taraflar, Reklam ve Analitik</h2>
       <p>
         Uygulama içinde reklam ağı, izleme pikseli, çökme raporu toplayıcı veya davranışsal analitik
-        hizmeti bulunmamaktadır. Dış bağlantı yalnızca Ayarlar ekranındaki bu gizlilik politikası
-        bağlantısına dokunduğunuzda sistem tarayıcısını açmak için kullanılır.
+        hizmeti bulunmamaktadır. Uygulama yalnızca iki durumda internete bağlanır: Kur’an bölümünde
+        bir sure açtığınızda ve Ayarlar ekranındaki bu gizlilik politikası bağlantısına dokunduğunuzda.
+      </p>
+      <p style="margin-top: 10px;">
+        Kur’an bölümünde bir sure açtığınızda ses, Islamic Network’ün sunucusundan
+        (<code>cdn.islamic.network</code>) çalınır. Bu hizmet, her internet bağlantısında olduğu gibi
+        IP adresinizi ve istenen sureyi görebilir. Uygulama bu hizmete ad, konum veya ibadet kaydı
+        göndermez.
       </p>
     </section>
 
@@ -225,7 +235,7 @@
     </section>
 
     <footer>
-      İftarım · Türkiye 2026–2027 Çevrimdışı Ramazan &amp; Vakit Uygulaması
+      İftarım · Türkiye 2026–2027 Ramazan &amp; Vakit Uygulaması
     </footer>
   </main>
 </body>
